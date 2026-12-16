@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+.mplconfig/
+__pycache__/
+kernelspecs/
+.jupyter_runtime/
+.ipython/
+data/
+pilot/
+pilot_residual/
+presentation/
+/demo.png
+*.pdf

@@ -1,0 +1,4 @@
+corruption,method,n,mean_mse,mean_psnr_db,mean_ssim
+"salt-and-pepper 10% RGB pixel locations (5% black, 5% white)",corrupt,2000,0.03129104524850845,15.09603500366211,0.47525453567504883
+"salt-and-pepper 10% RGB pixel locations (5% black, 5% white)",gaussian_blur,2000,0.007885303348302841,21.144695281982422,0.6933993101119995
+"salt-and-pepper 10% RGB pixel locations (5% black, 5% white)",autoencoder,2000,0.017592599615454674,17.608461380004883,0.5693865418434143

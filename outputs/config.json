@@ -1,0 +1,63 @@
+{
+  "batch_size": 128,
+  "best_epoch": 24,
+  "blur_grid": [
+    0.4,
+    0.7,
+    1.0,
+    1.3
+  ],
+  "blur_validation_psnr_db": {
+    "0.05": {
+      "0.4": 27.441329956054688,
+      "0.7": 27.503137588500977,
+      "1.0": 25.09840202331543,
+      "1.3": 23.39508628845215
+    },
+    "0.1": {
+      "0.4": 21.6860294342041,
+      "0.7": 25.029483795166016,
+      "1.0": 24.106229782104492,
+      "1.3": 22.894363403320312
+    },
+    "0.2": {
+      "0.4": 16.160566329956055,
+      "0.7": 20.977876663208008,
+      "1.0": 21.677305221557617,
+      "1.3": 21.367076873779297
+    }
+  },
+  "data_scale": "RGB uint8 / 255 in [0,1]",
+  "dataset": "CIFAR-10 official Python archive",
+  "dataset_url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+  "device": "CPU",
+  "epochs": 25,
+  "learning_rate": 0.001,
+  "loss": "MSE",
+  "metric_reference_check": "manual PSNR agrees with skimage.metrics.peak_signal_noise_ratio within 1e-5 dB",
+  "noise_sd": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "numpy_version": "2.2.6",
+  "optimizer": "Adam",
+  "parameter_count": 201155,
+  "seed": 72,
+  "selected_blur_sigma": {
+    "0.05": 0.7,
+    "0.1": 0.7,
+    "0.2": 1.0
+  },
+  "skimage_version": "0.25.2",
+  "smoke_seconds": 0.12950836395611987,
+  "split_rule": "NumPy default_rng(seed).permutation(50000): first n_train train, next n_val validation; default_rng(seed+1).permutation(10000): positions test_offset through test_offset+n_test-1 in official test",
+  "test_count": 2000,
+  "test_offset": 2000,
+  "threads": 6,
+  "torch_version": "2.14.0+cu130",
+  "torchvision_version": "0.29.0+cu130",
+  "total_seconds": 1513.1,
+  "train_count": 20000,
+  "val_count": 2000
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "recomputed_reference_metric_rows": 45,
+  "final_test_disjoint_from_pilot": true,
+  "summary_means_match": true,
+  "paired_means_match": true,
+  "finite_metrics": true
+}

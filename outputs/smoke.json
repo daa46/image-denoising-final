@@ -1,0 +1,11 @@
+{
+  "batch_seconds": 0.12950836395611987,
+  "finite": true,
+  "loss": 0.010158964432775974,
+  "output_range": [
+    0.0,
+    1.0
+  ],
+  "save_reload_identical": true,
+  "weights_changed": true
+}
